@@ -54,4 +54,4 @@ A quantitative asset allocation and market risk pipeline built in Python. Using 
 
 **Mustapha Ganiyu**
 
-BSc Economics (Honours) Candidate, University of Kent
+
